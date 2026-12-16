@@ -1,0 +1,10147 @@
+(kicad_sch
+	(version 20231120)
+	(generator "eeschema")
+	(generator_version "8.0")
+	(uuid af738c2d-7d95-477f-a9ec-3896d00a5766)
+	(paper "A3")
+	(title_block
+		(title "Hallman 5-tube superhet (from hand drawing)")
+		(date "2026-12-15")
+		(rev "1")
+		(comment 1 "Redrawn from Schematic_2026-12-15.pdf")
+	)
+	(lib_symbols
+		(symbol "hallman:R"
+			(pin_numbers hide)
+			(pin_names
+				(offset 0) hide)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 2.54 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(symbol "R_0_1"
+				(rectangle
+					(start -1.016 2.54)
+					(end 1.016 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "hallman:C"
+			(pin_numbers hide)
+			(pin_names
+				(offset 0) hide)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "C"
+				(at 2.54 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "C"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(symbol "C_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 3.048)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 3.048)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "hallman:CP"
+			(pin_numbers hide)
+			(pin_names
+				(offset 0) hide)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "C"
+				(at 2.54 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "CP"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(symbol "CP_0_1"
+				(rectangle
+					(start -2.032 1.016)
+					(end 2.032 0.508)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(text "+"
+					(at -2.794 1.778 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(symbol "CP_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 3.048)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 3.048)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "hallman:FUSE"
+			(pin_numbers hide)
+			(pin_names
+				(offset 0) hide)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "F"
+				(at 2.54 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "FUSE"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(symbol "FUSE_0_1"
+				(rectangle
+					(start -0.762 2.54)
+					(end 0.762 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "FUSE_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "hallman:SW"
+			(pin_numbers hide)
+			(pin_names
+				(offset 0) hide)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "SW"
+				(at 2.54 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SW"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(symbol "SW_0_1"
+				(circle
+					(center 0 2.286)
+					(radius 0.254)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -2.286)
+					(radius 0.254)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -2.032) (xy 1.905 2.032)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SW_1_1"
+				(pin passive line
+					(at 0 5.08 270)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "hallman:AC_IN"
+			(pin_numbers hide)
+			(pin_names
+				(offset 0) hide)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 2.54 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "AC_IN"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(symbol "AC_IN_0_1"
+				(rectangle
+					(start -2.54 3.81)
+					(end 2.54 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(text "AC"
+					(at 0 0.635 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(text "~"
+					(at 0 -1.27 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(symbol "AC_IN_1_1"
+				(pin passive line
+					(at 0 6.35 270)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -6.35 90)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "hallman:POT"
+			(pin_numbers hide)
+			(pin_names
+				(offset 0) hide)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "RV"
+				(at 2.54 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "POT"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(symbol "POT_0_1"
+				(rectangle
+					(start -1.016 2.54)
+					(end 1.016 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.524 0) (xy 2.286 0.635) (xy 2.286 -0.635) (xy 1.524 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+			)
+			(symbol "POT_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 3.556)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "hallman:CVAR_GANG"
+			(pin_numbers hide)
+			(pin_names
+				(offset 0) hide)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "VC"
+				(at 2.54 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "CVAR_GANG"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(symbol "CVAR_GANG_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -2.54) (xy 2.54 2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54) (xy 1.524 2.286) (xy 2.286 1.524) (xy 2.54 2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+			)
+			(symbol "CVAR_GANG_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 3.048)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 3.048)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "CVAR_GANG_2_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 3.048)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 3.048)
+					(name "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "hallman:ANTENNA"
+			(pin_numbers hide)
+			(pin_names
+				(offset 0) hide)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "AE"
+				(at 2.54 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "ANTENNA"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(symbol "ANTENNA_0_1"
+				(polyline
+					(pts
+						(xy 0 -2.54) (xy 0 2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 5.08) (xy 2.54 5.08) (xy 0 2.54) (xy -2.54 5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "ANTENNA_1_1"
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "hallman:SPEAKER"
+			(pin_numbers hide)
+			(pin_names
+				(offset 0) hide)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "LS"
+				(at 2.54 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SPEAKER"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(symbol "SPEAKER_0_1"
+				(rectangle
+					(start -2.54 2.54)
+					(end -0.508 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 2.54) (xy 2.54 5.08) (xy 2.54 -5.08) (xy -0.508 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SPEAKER_1_1"
+				(pin passive line
+					(at -5.08 1.27 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -1.27 0)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "hallman:XFMR_RF"
+			(pin_names
+				(offset 0) hide)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "T"
+				(at 2.54 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "XFMR_RF"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(symbol "XFMR_RF_0_1"
+				(arc
+					(start -1.524 2.54)
+					(mid -0.889 1.905)
+					(end -1.524 1.27)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -1.524 1.27)
+					(mid -0.889 0.635)
+					(end -1.524 0)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -1.524 0)
+					(mid -0.889 -0.635)
+					(end -1.524 -1.27)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -1.524 -1.27)
+					(mid -0.889 -1.905)
+					(end -1.524 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 1.524 2.54)
+					(mid 0.889 1.905)
+					(end 1.524 1.27)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 1.524 1.27)
+					(mid 0.889 0.635)
+					(end 1.524 0)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 1.524 0)
+					(mid 0.889 -0.635)
+					(end 1.524 -1.27)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 1.524 -1.27)
+					(mid 0.889 -1.905)
+					(end 1.524 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 3.302) (xy 0 -3.302)
+					)
+					(stroke
+						(width 0.254)
+						(type dash)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "XFMR_RF_1_1"
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.556)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.556)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 2.54 180)
+					(length 3.556)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -2.54 180)
+					(length 3.556)
+					(name "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "hallman:OSC_COIL"
+			(pin_names
+				(offset 0) hide)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "L"
+				(at 2.54 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "OSC_COIL"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(symbol "OSC_COIL_0_1"
+				(arc
+					(start 0 3.81)
+					(mid 0.635 3.175)
+					(end 0 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 2.54)
+					(mid 0.635 1.905)
+					(end 0 1.27)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 1.27)
+					(mid 0.635 0.635)
+					(end 0 0)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 0)
+					(mid 0.635 -0.635)
+					(end 0 -1.27)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -1.27)
+					(mid 0.635 -1.905)
+					(end 0 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -2.54)
+					(mid 0.635 -3.175)
+					(end 0 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "OSC_COIL_1_1"
+				(pin passive line
+					(at 0 6.35 270)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -6.35 90)
+					(length 2.54)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -1.27 0)
+					(length 5.08)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "hallman:OPT"
+			(pin_names
+				(offset 0) hide)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "T"
+				(at 2.54 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "OPT"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(symbol "OPT_0_1"
+				(arc
+					(start -1.905 2.54)
+					(mid -1.27 1.905)
+					(end -1.905 1.27)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -1.905 1.27)
+					(mid -1.27 0.635)
+					(end -1.905 0)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -1.905 0)
+					(mid -1.27 -0.635)
+					(end -1.905 -1.27)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -1.905 -1.27)
+					(mid -1.27 -1.905)
+					(end -1.905 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 1.905 2.54)
+					(mid 1.27 1.905)
+					(end 1.905 1.27)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 1.905 1.27)
+					(mid 1.27 0.635)
+					(end 1.905 0)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 1.905 0)
+					(mid 1.27 -0.635)
+					(end 1.905 -1.27)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 1.905 -1.27)
+					(mid 1.27 -1.905)
+					(end 1.905 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.381 3.81) (xy -0.381 -3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.381 3.81) (xy 0.381 -3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "OPT_1_1"
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.175)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.175)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 2.54 180)
+					(length 3.175)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -2.54 180)
+					(length 3.175)
+					(name "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "hallman:PT"
+			(pin_names
+				(offset 0) hide)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "T"
+				(at 2.54 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PT"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(symbol "PT_0_1"
+				(arc
+					(start -1.905 7.62)
+					(mid -1.27 6.985)
+					(end -1.905 6.35)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -1.905 6.35)
+					(mid -1.27 5.715)
+					(end -1.905 5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -1.905 5.08)
+					(mid -1.27 4.445)
+					(end -1.905 3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -1.905 3.81)
+					(mid -1.27 3.175)
+					(end -1.905 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -1.905 2.54)
+					(mid -1.27 1.905)
+					(end -1.905 1.27)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -1.905 1.27)
+					(mid -1.27 0.635)
+					(end -1.905 0)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -1.905 0)
+					(mid -1.27 -0.635)
+					(end -1.905 -1.27)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -1.905 -1.27)
+					(mid -1.27 -1.905)
+					(end -1.905 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -1.905 -2.54)
+					(mid -1.27 -3.175)
+					(end -1.905 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -1.905 -3.81)
+					(mid -1.27 -4.445)
+					(end -1.905 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -1.905 -5.08)
+					(mid -1.27 -5.715)
+					(end -1.905 -6.35)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -1.905 -6.35)
+					(mid -1.27 -6.985)
+					(end -1.905 -7.62)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 1.905 15.24)
+					(mid 1.27 14.605)
+					(end 1.905 13.97)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 1.905 13.97)
+					(mid 1.27 13.335)
+					(end 1.905 12.7)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 1.905 12.7)
+					(mid 1.27 12.065)
+					(end 1.905 11.43)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 1.905 11.43)
+					(mid 1.27 10.795)
+					(end 1.905 10.16)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 1.905 10.16)
+					(mid 1.27 9.525)
+					(end 1.905 8.89)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 1.905 8.89)
+					(mid 1.27 8.255)
+					(end 1.905 7.62)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 1.905 2.54)
+					(mid 1.27 1.905)
+					(end 1.905 1.27)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 1.905 1.27)
+					(mid 1.27 0.635)
+					(end 1.905 0)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 1.905 0)
+					(mid 1.27 -0.635)
+					(end 1.905 -1.27)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 1.905 -1.27)
+					(mid 1.27 -1.905)
+					(end 1.905 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 1.905 -7.62)
+					(mid 1.27 -8.255)
+					(end 1.905 -8.89)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 1.905 -8.89)
+					(mid 1.27 -9.525)
+					(end 1.905 -10.16)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 1.905 -10.16)
+					(mid 1.27 -10.795)
+					(end 1.905 -11.43)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 1.905 -11.43)
+					(mid 1.27 -12.065)
+					(end 1.905 -12.7)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 1.905 -12.7)
+					(mid 1.27 -13.335)
+					(end 1.905 -13.97)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 1.905 -13.97)
+					(mid 1.27 -14.605)
+					(end 1.905 -15.24)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.381 16.51) (xy -0.381 -16.51)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.381 16.51) (xy 0.381 -16.51)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(text "100V"
+					(at -4.445 0 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(text "283V"
+					(at 4.826 11.43 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(text "5V"
+					(at 4.445 0.635 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(text "(4.6V)"
+					(at 4.953 -0.762 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(text "6.3V"
+					(at 4.826 -11.43 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(symbol "PT_1_1"
+				(pin passive line
+					(at -7.62 7.62 0)
+					(length 5.715)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -7.62 0)
+					(length 5.715)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 15.24 180)
+					(length 5.715)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 7.62 180)
+					(length 5.715)
+					(name "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 2.54 180)
+					(length 5.715)
+					(name "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -2.54 180)
+					(length 5.715)
+					(name "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -7.62 180)
+					(length 5.715)
+					(name "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -15.24 180)
+					(length 5.715)
+					(name "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "hallman:TUBE_6WC5"
+			(pin_names
+				(offset 0) hide)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "V"
+				(at 2.54 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TUBE_6WC5"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(symbol "TUBE_6WC5_0_1"
+				(circle
+					(center 0 0)
+					(radius 7.62)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 4.445) (xy 2.54 4.445)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 7.62) (xy 0 4.445)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -3.81) (xy -2.54 -4.445) (xy 2.54 -4.445)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -4.445) (xy 0 -7.62)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.81 2.54) (xy -2.794 2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.159 2.54) (xy -1.143 2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 2.54) (xy 0.508 2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.143 2.54) (xy 2.159 2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.794 2.54) (xy 3.81 2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.81 1.27) (xy -2.794 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.159 1.27) (xy -1.143 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 1.27) (xy 0.508 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.143 1.27) (xy 2.159 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.794 1.27) (xy 3.81 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.81 0) (xy -2.794 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.159 0) (xy -1.143 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 0) (xy 0.508 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.143 0) (xy 2.159 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.794 0) (xy 3.81 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.81 -2.54) (xy -2.794 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.159 -2.54) (xy -1.143 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 -2.54) (xy 0.508 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.143 -2.54) (xy 2.159 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.794 -2.54) (xy 3.81 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -7.62 0) (xy -3.81 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 2.54) (xy 3.81 2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 -2.54) (xy 3.81 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.81 2.54) (xy 4.445 2.54) (xy 4.445 1.27) (xy 3.81 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TUBE_6WC5_1_1"
+				(pin passive line
+					(at 0 10.16 270)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 2.54 180)
+					(length 2.54)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 0 0)
+					(length 2.54)
+					(name "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -10.16 90)
+					(length 2.54)
+					(name "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 -2.54 180)
+					(length 2.54)
+					(name "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "hallman:TUBE_6D6"
+			(pin_names
+				(offset 0) hide)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "V"
+				(at 2.54 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TUBE_6D6"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(symbol "TUBE_6D6_0_1"
+				(circle
+					(center 0 0)
+					(radius 7.62)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 4.445) (xy 2.54 4.445)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 7.62) (xy 0 4.445)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -3.81) (xy -2.54 -4.445) (xy 2.54 -4.445)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -4.445) (xy 0 -7.62)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.81 2.54) (xy -2.794 2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.159 2.54) (xy -1.143 2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 2.54) (xy 0.508 2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.143 2.54) (xy 2.159 2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.794 2.54) (xy 3.81 2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.81 0) (xy -2.794 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.159 0) (xy -1.143 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 0) (xy 0.508 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.143 0) (xy 2.159 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.794 0) (xy 3.81 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.81 -2.54) (xy -2.794 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.159 -2.54) (xy -1.143 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 -2.54) (xy 0.508 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.143 -2.54) (xy 2.159 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.794 -2.54) (xy 3.81 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -7.62 -2.54) (xy -3.81 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -7.62 2.54) (xy -3.81 2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 0) (xy 3.81 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TUBE_6D6_1_1"
+				(pin passive line
+					(at 0 10.16 270)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 -2.54 0)
+					(length 2.54)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 0 180)
+					(length 2.54)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 2.54 0)
+					(length 2.54)
+					(name "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -10.16 90)
+					(length 2.54)
+					(name "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "hallman:TUBE_6ZP1"
+			(pin_names
+				(offset 0) hide)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "V"
+				(at 2.54 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TUBE_6ZP1"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(symbol "TUBE_6ZP1_0_1"
+				(circle
+					(center 0 0)
+					(radius 7.62)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 4.445) (xy 2.54 4.445)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 7.62) (xy 0 4.445)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -3.81) (xy -2.54 -4.445) (xy 2.54 -4.445)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -4.445) (xy 0 -7.62)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.81 2.54) (xy -2.794 2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.159 2.54) (xy -1.143 2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 2.54) (xy 0.508 2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.143 2.54) (xy 2.159 2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.794 2.54) (xy 3.81 2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.81 0) (xy -2.794 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.159 0) (xy -1.143 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 0) (xy 0.508 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.143 0) (xy 2.159 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.794 0) (xy 3.81 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.81 -2.54) (xy -2.794 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.159 -2.54) (xy -1.143 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 -2.54) (xy 0.508 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.143 -2.54) (xy 2.159 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.794 -2.54) (xy 3.81 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -7.62 -2.54) (xy -3.81 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 0) (xy 3.81 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.81 2.54) (xy -4.445 2.54) (xy -4.445 -4.445) (xy -2.54 -4.445)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TUBE_6ZP1_1_1"
+				(pin passive line
+					(at 0 10.16 270)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 -2.54 0)
+					(length 2.54)
+					(name "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 0 180)
+					(length 2.54)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -10.16 90)
+					(length 2.54)
+					(name "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "hallman:TUBE_6ZDH3A"
+			(pin_names
+				(offset 0) hide)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "V"
+				(at 2.54 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TUBE_6ZDH3A"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(symbol "TUBE_6ZDH3A_0_1"
+				(circle
+					(center 0 0)
+					(radius 7.62)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 4.445) (xy 2.54 4.445)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 7.62) (xy 0 4.445)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -3.81) (xy -2.54 -4.445) (xy 2.54 -4.445)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -4.445) (xy 0 -7.62)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.81 1.27) (xy -2.794 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.159 1.27) (xy -1.143 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 1.27) (xy 0.508 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.143 1.27) (xy 2.159 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.794 1.27) (xy 3.81 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -7.62 1.27) (xy -3.81 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -7.62 -2.54) (xy -4.445 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -4.445 -1.905) (xy -4.445 -3.175)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TUBE_6ZDH3A_1_1"
+				(pin passive line
+					(at 0 10.16 270)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 1.27 0)
+					(length 2.54)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 -2.54 0)
+					(length 2.54)
+					(name "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -10.16 90)
+					(length 2.54)
+					(name "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "hallman:TUBE_6E5"
+			(pin_names
+				(offset 0) hide)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "V"
+				(at 2.54 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TUBE_6E5"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(symbol "TUBE_6E5_0_1"
+				(circle
+					(center 0 0)
+					(radius 7.62)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 4.445) (xy 2.54 4.445)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 7.62) (xy 0 4.445)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -3.81) (xy -2.54 -4.445) (xy 2.54 -4.445)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -4.445) (xy 0 -7.62)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.81 0) (xy -2.794 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.159 0) (xy -1.143 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 0) (xy 0.508 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.143 0) (xy 2.159 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.794 0) (xy 3.81 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -7.62 0) (xy -3.81 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -3.81 3.175)
+					(mid 0 6.35)
+					(end 3.81 3.175)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 3.81) (xy 3.81 3.175)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TUBE_6E5_1_1"
+				(pin passive line
+					(at 0 10.16 270)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 0 0)
+					(length 2.54)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 3.81 180)
+					(length 2.54)
+					(name "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -10.16 90)
+					(length 2.54)
+					(name "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "hallman:TUBE_12F"
+			(pin_names
+				(offset 0) hide)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "V"
+				(at 2.54 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TUBE_12F"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(symbol "TUBE_12F_0_1"
+				(circle
+					(center 0 0)
+					(radius 7.62)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 3.81) (xy 2.54 3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 7.62) (xy 0 3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -7.62) (xy -2.54 -6.35) (xy 0 -1.27) (xy 2.54 -6.35) (xy 2.54 -7.62)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TUBE_12F_1_1"
+				(pin passive line
+					(at 0 10.16 270)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -10.16 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -10.16 90)
+					(length 2.54)
+					(name "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "hallman:GND"
+			(power)
+			(pin_numbers hide)
+			(pin_names
+				(offset 0) hide)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board no)
+			(property "Reference" "#PWR"
+				(at 2.54 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					) hide)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0) hide
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "hallman:ANTENNA")
+		(at 15 55 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid f57e7da0-5f02-4709-aaec-5bfac9332cc4)
+		(property "Reference" "AE1"
+			(at 18.81 51.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Antenna"
+			(at 18.81 53.095 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 15 55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Datasheet" ""
+			(at 15 55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Description" ""
+			(at 15 55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(pin "1"
+			(uuid d988a160-c9c0-46e2-9b34-5a71d9e75602)
+		)
+		(instances
+			(project "hallman_radio_mod_kicad"
+				(path "/af738c2d-7d95-477f-a9ec-3896d00a5766"
+					(reference "AE1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 15 60.08) (xy 15 62.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid dfc71ba3-3b4e-4e8e-9503-cf94fa65cfc2)
+	)
+	(label "ANT"
+		(at 15 62.62 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid 1a844ebe-dcc7-448a-803a-19555e1a9986)
+	)
+	(symbol
+		(lib_id "hallman:XFMR_RF")
+		(at 32 55 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid b9d63f93-e80e-4f16-8433-9726112b28bb)
+		(property "Reference" "T1"
+			(at 29.46 49.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Antenna coil"
+			(at 29.46 61.985 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 32 55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Datasheet" ""
+			(at 32 55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Description" ""
+			(at 32 55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(pin "1"
+			(uuid aae187f2-6df9-4c87-bf7c-2a430d888bde)
+		)
+		(pin "2"
+			(uuid 88f8d794-f93c-4de0-aab8-4757263f5cfd)
+		)
+		(pin "3"
+			(uuid 43dff4f7-2a34-4d7d-89bf-81fa484b55e3)
+		)
+		(pin "4"
+			(uuid a4500085-eee9-4d90-8b81-6d494b128f7e)
+		)
+		(instances
+			(project "hallman_radio_mod_kicad"
+				(path "/af738c2d-7d95-477f-a9ec-3896d00a5766"
+					(reference "T1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 26.92 52.46) (xy 24.38 52.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 291c0665-765b-47cf-89cb-a1567a1c67eb)
+	)
+	(label "ANT"
+		(at 24.38 52.46 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid da3b770d-65a3-49c2-9067-d2fde53a8109)
+	)
+	(wire
+		(pts
+			(xy 26.92 57.54) (xy 24.38 57.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 8472e468-9989-4642-b3d4-9a6d47ed260a)
+	)
+	(wire
+		(pts
+			(xy 24.38 57.54) (xy 24.38 60.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 02504314-ef56-473e-8875-af917e77e9ef)
+	)
+	(symbol
+		(lib_id "hallman:GND")
+		(at 24.38 60.08 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid 7bc96e1c-96db-4706-a3fd-1830eb346284)
+		(property "Reference" "#PWR01"
+			(at 24.38 66.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Value" "GND"
+			(at 24.38 63.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Footprint" ""
+			(at 24.38 60.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Datasheet" ""
+			(at 24.38 60.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Description" ""
+			(at 24.38 60.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(pin "1"
+			(uuid 8f1a4b73-2e20-4993-ba5e-8845bbc4a565)
+		)
+		(instances
+			(project "hallman_radio_mod_kicad"
+				(path "/af738c2d-7d95-477f-a9ec-3896d00a5766"
+					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 37.08 52.46) (xy 39.62 52.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 31bb6528-c2d8-4854-8b8b-fd94ba4f8adb)
+	)
+	(label "RF_G"
+		(at 39.62 52.46 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid 0a681743-0d2b-4d49-8db8-c9266ddeb1bd)
+	)
+	(wire
+		(pts
+			(xy 37.08 57.54) (xy 39.62 57.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid e8ea5925-b03d-4b6d-a043-3ab5084dc30f)
+	)
+	(wire
+		(pts
+			(xy 39.62 57.54) (xy 39.62 60.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 3160e7fa-b366-4e31-ac8f-8fa8608104f2)
+	)
+	(symbol
+		(lib_id "hallman:GND")
+		(at 39.62 60.08 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid 281347b0-52b1-47e1-9cd4-9cc83ebc50ef)
+		(property "Reference" "#PWR02"
+			(at 39.62 66.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Value" "GND"
+			(at 39.62 63.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Footprint" ""
+			(at 39.62 60.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Datasheet" ""
+			(at 39.62 60.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Description" ""
+			(at 39.62 60.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(pin "1"
+			(uuid 331401af-d711-443f-abf4-73f423e85916)
+		)
+		(instances
+			(project "hallman_radio_mod_kicad"
+				(path "/af738c2d-7d95-477f-a9ec-3896d00a5766"
+					(reference "#PWR02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "hallman:CVAR_GANG")
+		(at 55 55 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid b38e5d3c-21cb-415f-8985-add3e105382a)
+		(property "Reference" "VC1"
+			(at 57.54 54.365 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2-gang tuning"
+			(at 57.54 56.905 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 55 55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Datasheet" ""
+			(at 55 55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Description" ""
+			(at 55 55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(pin "1"
+			(uuid eab7ef22-5cb4-47c5-b4db-bbea05a46863)
+		)
+		(pin "2"
+			(uuid 2f0182bf-7541-4f74-9dff-40ce6444b079)
+		)
+		(instances
+			(project "hallman_radio_mod_kicad"
+				(path "/af738c2d-7d95-477f-a9ec-3896d00a5766"
+					(reference "VC1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 55 51.19) (xy 55 48.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 2dd1d77e-d35f-4ba3-9101-2bcdbb75fc57)
+	)
+	(label "RF_G"
+		(at 55 48.65 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid b6a78970-7070-4b1a-b4d2-bc72aac78c06)
+	)
+	(wire
+		(pts
+			(xy 55 58.81) (xy 55 61.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 66be1da5-544b-4b38-b227-838df1098a6a)
+	)
+	(symbol
+		(lib_id "hallman:GND")
+		(at 55 61.35 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid 66f4d4ad-2682-482a-9222-edf61f4f6d4e)
+		(property "Reference" "#PWR03"
+			(at 55 67.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Value" "GND"
+			(at 55 65.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 55 61.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Datasheet" ""
+			(at 55 61.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Description" ""
+			(at 55 61.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(pin "1"
+			(uuid 540a4932-6d21-462d-b5a9-5ead46f1e987)
+		)
+		(instances
+			(project "hallman_radio_mod_kicad"
+				(path "/af738c2d-7d95-477f-a9ec-3896d00a5766"
+					(reference "#PWR03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "hallman:TUBE_6WC5")
+		(at 85 55 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid 285f8ad3-9546-400b-8d67-75858eece6a1)
+		(property "Reference" "V1"
+			(at 91.35 43.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "6W-C5"
+			(at 91.35 45.475 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 85 55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Datasheet" ""
+			(at 85 55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Description" ""
+			(at 85 55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(pin "2"
+			(uuid 79373d86-e030-4183-826c-565606abd67e)
+		)
+		(pin "3"
+			(uuid b221c20d-351a-4754-8c04-bb84a9275e36)
+		)
+		(pin "4"
+			(uuid 9d8a3da4-8b7a-48ed-9a93-32b2e570262c)
+		)
+		(pin "5"
+			(uuid c30c41dc-3ead-44a1-ad7e-bb1a3d3bc86c)
+		)
+		(pin "6"
+			(uuid a32fd80c-15fb-4c41-87a0-37a1491bce2e)
+		)
+		(instances
+			(project "hallman_radio_mod_kicad"
+				(path "/af738c2d-7d95-477f-a9ec-3896d00a5766"
+					(reference "V1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 85 44.84) (xy 85 42.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid ed8a64ae-b4cd-4749-a364-b2f3886e503f)
+	)
+	(label "CONV_P"
+		(at 85 42.3 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid 4afdc12e-5326-4f03-96d6-2a113d6737d4)
+	)
+	(wire
+		(pts
+			(xy 95.16 52.46) (xy 97.7 52.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid bbb1076d-8d74-450a-a411-8ddffe0b9b49)
+	)
+	(label "SCREEN"
+		(at 97.7 52.46 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid 313457b0-8c77-4266-85ec-4b97609de009)
+	)
+	(wire
+		(pts
+			(xy 74.84 55) (xy 72.3 55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid cfec5e37-33ba-4379-9f8c-904a5f919e8a)
+	)
+	(label "RF_G"
+		(at 72.3 55 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid f4506568-5a54-4725-9bf3-56b8028ce8cc)
+	)
+	(wire
+		(pts
+			(xy 85 65.16) (xy 85 67.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 01a54e36-9f77-4432-ba8e-f0865ecd09a1)
+	)
+	(label "OSC_K"
+		(at 85 67.7 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid 72daacbc-f57d-4548-a334-786a24e496e9)
+	)
+	(wire
+		(pts
+			(xy 95.16 57.54) (xy 97.7 57.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 218af8f0-b98a-40fa-bcc3-646f5b1964e6)
+	)
+	(label "OSC_G"
+		(at 97.7 57.54 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid 45083fc5-837b-4d6a-90a9-aee41594ded3)
+	)
+	(symbol
+		(lib_id "hallman:R")
+		(at 112 55 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid 74d9fcc9-8642-4620-b58a-b85f4073fceb)
+		(property "Reference" "R1"
+			(at 114.54 54.365 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "20k"
+			(at 114.54 56.905 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 112 55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Datasheet" ""
+			(at 112 55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Description" ""
+			(at 112 55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(pin "1"
+			(uuid 8717f6c8-2e93-4d8b-8bfe-c526f74bd70a)
+		)
+		(pin "2"
+			(uuid cd33cde1-6b80-4886-a407-8b3bf55a6c98)
+		)
+		(instances
+			(project "hallman_radio_mod_kicad"
+				(path "/af738c2d-7d95-477f-a9ec-3896d00a5766"
+					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 112 51.19) (xy 112 48.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 14b5a892-b901-430a-86cd-4fc378001e1a)
+	)
+	(label "OSC_G"
+		(at 112 48.65 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid c3de3b48-78df-4608-9ccb-dd1774f9dd43)
+	)
+	(wire
+		(pts
+			(xy 112 58.81) (xy 112 61.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 39ed5dee-9c13-46cc-a874-98f56d871452)
+	)
+	(symbol
+		(lib_id "hallman:GND")
+		(at 112 61.35 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid b8026f84-3967-44b8-8f2a-56038db824a8)
+		(property "Reference" "#PWR04"
+			(at 112 67.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Value" "GND"
+			(at 112 65.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 112 61.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Datasheet" ""
+			(at 112 61.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Description" ""
+			(at 112 61.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(pin "1"
+			(uuid 27d4df23-4994-4f64-ad09-8395a18c7040)
+		)
+		(instances
+			(project "hallman_radio_mod_kicad"
+				(path "/af738c2d-7d95-477f-a9ec-3896d00a5766"
+					(reference "#PWR04")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "hallman:C")
+		(at 126 55 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid 8e10bea3-56ec-4c28-9ec5-6fe3a0ea5026)
+		(property "Reference" "C1"
+			(at 128.54 54.365 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100p"
+			(at 128.54 56.905 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 126 55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Datasheet" ""
+			(at 126 55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Description" ""
+			(at 126 55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(pin "1"
+			(uuid 9b464e72-4eb5-4281-b17d-aab7cdcced2d)
+		)
+		(pin "2"
+			(uuid 18053db3-eedd-4764-9b3e-aeb6f270921c)
+		)
+		(instances
+			(project "hallman_radio_mod_kicad"
+				(path "/af738c2d-7d95-477f-a9ec-3896d00a5766"
+					(reference "C1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 126 51.19) (xy 126 48.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid c3e4ba7b-13cc-4e6a-9171-4ad4c693ae2b)
+	)
+	(label "OSC_G"
+		(at 126 48.65 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid 471cf84d-4792-4055-8030-d2b1bbdb1e70)
+	)
+	(wire
+		(pts
+			(xy 126 58.81) (xy 126 61.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid bb7ef137-d685-455b-89aa-82752f855ff8)
+	)
+	(label "OSC_T"
+		(at 126 61.35 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid c7991748-57db-4c39-ad3a-f2a372c7302d)
+	)
+	(symbol
+		(lib_id "hallman:OSC_COIL")
+		(at 146 55 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid 488d3aeb-f73a-4d91-8a90-ed6f68dfc956)
+		(property "Reference" "L1"
+			(at 148.54 54.365 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Osc coil"
+			(at 148.54 56.905 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 146 55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Datasheet" ""
+			(at 146 55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Description" ""
+			(at 146 55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(pin "1"
+			(uuid 2e746c39-5203-44d1-89b4-8ba819bb2f71)
+		)
+		(pin "3"
+			(uuid ac111ab1-b159-4e3d-b662-88b863c3cb04)
+		)
+		(pin "2"
+			(uuid 4c0c7fe3-cedc-4426-91f2-baa92ddda613)
+		)
+		(instances
+			(project "hallman_radio_mod_kicad"
+				(path "/af738c2d-7d95-477f-a9ec-3896d00a5766"
+					(reference "L1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 146 48.65) (xy 146 46.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 66ca8330-1295-4d25-9e7f-6160dea1ae73)
+	)
+	(label "OSC_T"
+		(at 146 46.11 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid e2bc4266-2177-43f5-9241-6e190ec3928b)
+	)
+	(wire
+		(pts
+			(xy 140.92 56.27) (xy 138.38 56.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 10b1af2f-e7fd-4357-9d64-45d21832cb55)
+	)
+	(label "OSC_K"
+		(at 138.38 56.27 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid 649e5002-0f15-4592-a2f5-8cb83c3954de)
+	)
+	(wire
+		(pts
+			(xy 146 61.35) (xy 146 63.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 61f854e9-a154-4452-b261-85f452675df1)
+	)
+	(symbol
+		(lib_id "hallman:GND")
+		(at 146 63.89 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid ceb322fa-65be-48ee-a4cc-4f0fd09b0901)
+		(property "Reference" "#PWR05"
+			(at 146 69.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Value" "GND"
+			(at 146 67.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 146 63.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Datasheet" ""
+			(at 146 63.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Description" ""
+			(at 146 63.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(pin "1"
+			(uuid d95d7fc2-f846-48ce-a09a-fb1a2a0c39aa)
+		)
+		(instances
+			(project "hallman_radio_mod_kicad"
+				(path "/af738c2d-7d95-477f-a9ec-3896d00a5766"
+					(reference "#PWR05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "hallman:CVAR_GANG")
+		(at 158 55 0)
+		(unit 2)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid fe44d956-e823-400b-b285-b6ce047ee761)
+		(property "Reference" "VC1"
+			(at 160.54 54.365 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2-gang tuning"
+			(at 160.54 56.905 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 158 55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Datasheet" ""
+			(at 158 55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Description" ""
+			(at 158 55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(pin "3"
+			(uuid 1c1f6cb3-36f2-4f8a-addc-48bc4296ce05)
+		)
+		(pin "4"
+			(uuid 56a495fc-c00a-43b1-bcc0-1395d5cb4e4b)
+		)
+		(instances
+			(project "hallman_radio_mod_kicad"
+				(path "/af738c2d-7d95-477f-a9ec-3896d00a5766"
+					(reference "VC1")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 158 51.19) (xy 158 48.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 38bac6d8-f81e-42cf-9298-5ccf0d27c948)
+	)
+	(label "OSC_T"
+		(at 158 48.65 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid bbf059d4-1988-4733-865c-775c8511067b)
+	)
+	(wire
+		(pts
+			(xy 158 58.81) (xy 158 61.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 9cba49f1-7244-4a32-9671-c1e8e305785c)
+	)
+	(symbol
+		(lib_id "hallman:GND")
+		(at 158 61.35 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid 5c469c30-db57-4605-87b1-a21defe9cc3f)
+		(property "Reference" "#PWR06"
+			(at 158 67.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Value" "GND"
+			(at 158 65.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 158 61.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Datasheet" ""
+			(at 158 61.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Description" ""
+			(at 158 61.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(pin "1"
+			(uuid a6f935bc-9a89-4895-9559-a8d4b3c85ae6)
+		)
+		(instances
+			(project "hallman_radio_mod_kicad"
+				(path "/af738c2d-7d95-477f-a9ec-3896d00a5766"
+					(reference "#PWR06")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "hallman:C")
+		(at 172 55 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid 95924f1b-6534-4a07-ba5d-e40a6e08bb6a)
+		(property "Reference" "C2"
+			(at 174.54 54.365 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "47n"
+			(at 174.54 56.905 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 172 55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Datasheet" ""
+			(at 172 55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Description" ""
+			(at 172 55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(pin "1"
+			(uuid 00b4ee53-c012-4e1a-9c65-22e47fa13f62)
+		)
+		(pin "2"
+			(uuid 979a3c78-b51e-4926-b3f3-cdb4e856509d)
+		)
+		(instances
+			(project "hallman_radio_mod_kicad"
+				(path "/af738c2d-7d95-477f-a9ec-3896d00a5766"
+					(reference "C2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 172 51.19) (xy 172 48.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 0d332429-6823-42ee-9921-5b5fdd872a3a)
+	)
+	(label "SCREEN"
+		(at 172 48.65 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid e8a9b04f-35c2-4537-a3af-e2e3ee6415f0)
+	)
+	(wire
+		(pts
+			(xy 172 58.81) (xy 172 61.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid e533f1a7-b7e6-47dd-ba84-95a827beb1a7)
+	)
+	(symbol
+		(lib_id "hallman:GND")
+		(at 172 61.35 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid f50f1651-87f9-4d7e-8bac-8786ff16381c)
+		(property "Reference" "#PWR07"
+			(at 172 67.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Value" "GND"
+			(at 172 65.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 172 61.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Datasheet" ""
+			(at 172 61.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Description" ""
+			(at 172 61.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(pin "1"
+			(uuid 6d4c77bd-bd0e-4951-8f3e-8566e1e7fbb8)
+		)
+		(instances
+			(project "hallman_radio_mod_kicad"
+				(path "/af738c2d-7d95-477f-a9ec-3896d00a5766"
+					(reference "#PWR07")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "hallman:R")
+		(at 186 55 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid f489c97a-367a-49f0-a868-792297918729)
+		(property "Reference" "R2"
+			(at 188.54 54.365 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 188.54 56.905 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 186 55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Datasheet" ""
+			(at 186 55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Description" ""
+			(at 186 55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(pin "1"
+			(uuid 3ecfe3cf-edc4-4080-8ef0-c5c2f9dfaac5)
+		)
+		(pin "2"
+			(uuid e93648e9-48b3-449a-af9b-7dd71dfb177a)
+		)
+		(instances
+			(project "hallman_radio_mod_kicad"
+				(path "/af738c2d-7d95-477f-a9ec-3896d00a5766"
+					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 186 51.19) (xy 186 48.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid a4b3187c-0b22-40b9-8d27-ca18650286b4)
+	)
+	(label "SCREEN"
+		(at 186 48.65 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid c62aa6cc-483d-4515-b6dd-04d1e7b36362)
+	)
+	(wire
+		(pts
+			(xy 186 58.81) (xy 186 61.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 03409b53-3adb-4ad5-95a5-a5a37fc70bfa)
+	)
+	(label "A"
+		(at 186 61.35 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid 73423386-6359-436b-ba23-2e7ca566a9bd)
+	)
+	(symbol
+		(lib_id "hallman:XFMR_RF")
+		(at 210 55 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid d1754474-d245-4a7e-b1b2-984fc3342d23)
+		(property "Reference" "T2"
+			(at 207.46 49.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "IFT1 455kHz"
+			(at 207.46 61.985 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 210 55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Datasheet" ""
+			(at 210 55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Description" ""
+			(at 210 55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(pin "1"
+			(uuid e14a8441-c470-4708-9d06-b50fe72cce08)
+		)
+		(pin "2"
+			(uuid e491663d-f832-424f-a54b-870694541f52)
+		)
+		(pin "3"
+			(uuid 9b415de1-4b90-4c19-bbfe-8d65ef51ec6d)
+		)
+		(pin "4"
+			(uuid 5bca84f0-2112-40de-8f9b-3bfa1bd28cf3)
+		)
+		(instances
+			(project "hallman_radio_mod_kicad"
+				(path "/af738c2d-7d95-477f-a9ec-3896d00a5766"
+					(reference "T2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 204.92 52.46) (xy 202.38 52.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid d5f1f71e-c3a5-49e2-ad53-6e59480a9c75)
+	)
+	(label "CONV_P"
+		(at 202.38 52.46 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid 4f5f44c8-7429-44c4-b69b-87a07cf2c463)
+	)
+	(wire
+		(pts
+			(xy 204.92 57.54) (xy 202.38 57.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid d1dfae8c-4b86-44a3-8c8d-910f89811195)
+	)
+	(label "A"
+		(at 202.38 57.54 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid f64b5f34-4eca-4db9-b808-15593aef160d)
+	)
+	(wire
+		(pts
+			(xy 215.08 52.46) (xy 217.62 52.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 41e31205-0105-4367-81d7-a7a568a392db)
+	)
+	(label "IF_G"
+		(at 217.62 52.46 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid f94c2393-ef0e-483a-a24f-c9af6e2a661a)
+	)
+	(wire
+		(pts
+			(xy 215.08 57.54) (xy 217.62 57.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 49b81a3a-8684-45a0-9695-97078b800a8f)
+	)
+	(label "AVC"
+		(at 217.62 57.54 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid a4a67792-11cf-448d-8abe-0a4a8624f16f)
+	)
+	(symbol
+		(lib_id "hallman:TUBE_6D6")
+		(at 250 55 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid 93de9511-114d-4ef1-a5cc-544d88c7915f)
+		(property "Reference" "V2"
+			(at 256.35 43.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "UZ-6D6"
+			(at 256.35 45.475 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 250 55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Datasheet" ""
+			(at 250 55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Description" ""
+			(at 250 55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(pin "2"
+			(uuid e7c37bb7-e2c3-4725-a903-b8c82b4f1f92)
+		)
+		(pin "G"
+			(uuid c2e2c311-ba61-43bd-9880-042d62da466e)
+		)
+		(pin "3"
+			(uuid aace39ca-93ff-4406-b2d9-13db5ccb57e8)
+		)
+		(pin "4"
+			(uuid a369241a-0f21-4b06-a555-370c347cd7e1)
+		)
+		(pin "5"
+			(uuid d53a86f0-2b74-48e3-9b74-d22f57cbc37e)
+		)
+		(instances
+			(project "hallman_radio_mod_kicad"
+				(path "/af738c2d-7d95-477f-a9ec-3896d00a5766"
+					(reference "V2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 250 44.84) (xy 250 42.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid b0d6731f-394a-4b96-8c65-c3b4ef32a30c)
+	)
+	(label "IF_P"
+		(at 250 42.3 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid 1980de1b-c700-451f-8295-2e5adcea74de)
+	)
+	(wire
+		(pts
+			(xy 260.16 55) (xy 262.7 55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 8b7418cb-8723-45c0-bae2-e59c07c8dac1)
+	)
+	(label "SCREEN"
+		(at 262.7 55 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid 4b397127-69a5-4b4c-9549-f1a7ae39e0cb)
+	)
+	(wire
+		(pts
+			(xy 239.84 52.46) (xy 237.3 52.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 43cbfdd4-9881-447c-995b-a37aee37866c)
+	)
+	(wire
+		(pts
+			(xy 237.3 52.46) (xy 237.3 49.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 8311fc36-ccf2-46ab-9076-7b9c19b47a71)
+	)
+	(symbol
+		(lib_id "hallman:GND")
+		(at 237.3 49.92 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid ab6d1921-fb6f-4a18-9726-5ac1b566a57e)
+		(property "Reference" "#PWR08"
+			(at 237.3 55.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Value" "GND"
+			(at 237.3 46.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Footprint" ""
+			(at 237.3 49.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Datasheet" ""
+			(at 237.3 49.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Description" ""
+			(at 237.3 49.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(pin "1"
+			(uuid be5efff0-4cf5-4dc8-959b-cb0dedebddb0)
+		)
+		(instances
+			(project "hallman_radio_mod_kicad"
+				(path "/af738c2d-7d95-477f-a9ec-3896d00a5766"
+					(reference "#PWR08")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 250 65.16) (xy 250 67.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid dcb3d994-3eda-4239-a946-cafe803bc3c0)
+	)
+	(symbol
+		(lib_id "hallman:GND")
+		(at 250 67.7 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid cb115df0-789d-4052-b103-8e03126c2228)
+		(property "Reference" "#PWR09"
+			(at 250 73.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Value" "GND"
+			(at 250 71.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 250 67.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Datasheet" ""
+			(at 250 67.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Description" ""
+			(at 250 67.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(pin "1"
+			(uuid 66a4fbf9-f55f-42fa-b8b8-0504a131355b)
+		)
+		(instances
+			(project "hallman_radio_mod_kicad"
+				(path "/af738c2d-7d95-477f-a9ec-3896d00a5766"
+					(reference "#PWR09")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 239.84 57.54) (xy 237.3 57.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 58c04735-180e-4520-8a71-db5e528f9855)
+	)
+	(label "IF_G"
+		(at 237.3 57.54 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid 02b22cc6-b9ff-4438-b6aa-b57fd583aff4)
+	)
+	(symbol
+		(lib_id "hallman:XFMR_RF")
+		(at 290 55 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid cf8a6f91-6fa1-4159-ad5d-19d42906562f)
+		(property "Reference" "T3"
+			(at 287.46 49.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "IFT2 455kHz"
+			(at 287.46 61.985 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 290 55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Datasheet" ""
+			(at 290 55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Description" ""
+			(at 290 55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(pin "1"
+			(uuid 32024f13-e512-4329-88a4-1cfe363c96f1)
+		)
+		(pin "2"
+			(uuid 6b0cb349-66ec-40f9-94f7-1f63cea0eefc)
+		)
+		(pin "3"
+			(uuid bd7b8cf6-3c81-41ff-a98a-da3681e78570)
+		)
+		(pin "4"
+			(uuid 1bd18129-e664-4263-9de0-9b169d22eb93)
+		)
+		(instances
+			(project "hallman_radio_mod_kicad"
+				(path "/af738c2d-7d95-477f-a9ec-3896d00a5766"
+					(reference "T3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 284.92 52.46) (xy 282.38 52.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid c4d2436e-cabd-4f71-b1ba-f8d0b3c68b9d)
+	)
+	(label "IF_P"
+		(at 282.38 52.46 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid 38d9291a-d49f-4cc9-a9ef-776d296c826f)
+	)
+	(wire
+		(pts
+			(xy 284.92 57.54) (xy 282.38 57.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 79630dce-5e6a-4bc3-ab1e-a0ebfbb56891)
+	)
+	(label "A"
+		(at 282.38 57.54 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid 6ee11f1f-f2b3-4f40-a85a-e712578d9d78)
+	)
+	(wire
+		(pts
+			(xy 295.08 52.46) (xy 297.62 52.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 126c5e01-624b-495b-afe8-02b2fe52824e)
+	)
+	(label "C"
+		(at 297.62 52.46 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid 02e13949-1aac-4ea6-b16f-87e237ae1c93)
+	)
+	(wire
+		(pts
+			(xy 295.08 57.54) (xy 297.62 57.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid b0c1f650-3b4e-4663-b87a-4031e6ce80b5)
+	)
+	(label "D"
+		(at 297.62 57.54 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid a20090e6-a48d-4ea2-b670-21cd964ded40)
+	)
+	(symbol
+		(lib_id "hallman:C")
+		(at 312 55 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid f7c8b059-8d6c-4138-bac4-4823fb109bb8)
+		(property "Reference" "C3"
+			(at 314.54 54.365 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "47n"
+			(at 314.54 56.905 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 312 55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Datasheet" ""
+			(at 312 55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Description" ""
+			(at 312 55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(pin "1"
+			(uuid d582514a-7191-4138-a5b7-bbece964388c)
+		)
+		(pin "2"
+			(uuid 8b510321-2a8f-4594-8dc9-e8c4e692212f)
+		)
+		(instances
+			(project "hallman_radio_mod_kicad"
+				(path "/af738c2d-7d95-477f-a9ec-3896d00a5766"
+					(reference "C3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 312 51.19) (xy 312 48.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid be7d6f3f-5bf7-421d-a229-3dfccaa822e7)
+	)
+	(label "AVC"
+		(at 312 48.65 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid 495a0ed4-a3cd-4c04-9dca-9ad9f5fa6cae)
+	)
+	(wire
+		(pts
+			(xy 312 58.81) (xy 312 61.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid ac18bfea-392b-462f-86ef-f153b5f03c74)
+	)
+	(symbol
+		(lib_id "hallman:GND")
+		(at 312 61.35 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid 90cec43a-e683-482b-a81a-c3fcd6a96451)
+		(property "Reference" "#PWR10"
+			(at 312 67.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Value" "GND"
+			(at 312 65.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 312 61.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Datasheet" ""
+			(at 312 61.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Description" ""
+			(at 312 61.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(pin "1"
+			(uuid f45e273a-865d-4355-8814-49de66b0cce1)
+		)
+		(instances
+			(project "hallman_radio_mod_kicad"
+				(path "/af738c2d-7d95-477f-a9ec-3896d00a5766"
+					(reference "#PWR10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "hallman:R")
+		(at 326 55 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid 5196572e-5769-42b2-9ff3-d0275f8a599e)
+		(property "Reference" "R3"
+			(at 328.54 54.365 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2M"
+			(at 328.54 56.905 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 326 55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Datasheet" ""
+			(at 326 55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Description" ""
+			(at 326 55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(pin "1"
+			(uuid af25417b-a286-4a86-b06d-d3ffa87c7654)
+		)
+		(pin "2"
+			(uuid 86cc0f7c-bec5-4948-98d7-98888be90a43)
+		)
+		(instances
+			(project "hallman_radio_mod_kicad"
+				(path "/af738c2d-7d95-477f-a9ec-3896d00a5766"
+					(reference "R3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 326 51.19) (xy 326 48.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 7962a671-708c-4988-a925-430cfd08621b)
+	)
+	(label "AVC"
+		(at 326 48.65 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid 9791b321-67c6-4397-ad47-c0277197b329)
+	)
+	(wire
+		(pts
+			(xy 326 58.81) (xy 326 61.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 9885c387-21b5-49dd-9fe4-976f7599bddf)
+	)
+	(label "B"
+		(at 326 61.35 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid 664a449e-5205-4713-bd12-0921097c8bfd)
+	)
+	(symbol
+		(lib_id "hallman:TUBE_6E5")
+		(at 355 55 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid 43dc5efe-793d-4159-80a3-c890efcac28c)
+		(property "Reference" "V3"
+			(at 361.35 43.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "6E5"
+			(at 361.35 45.475 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 355 55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Datasheet" ""
+			(at 355 55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Description" ""
+			(at 355 55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(pin "2"
+			(uuid 28ef1294-5756-4031-a3df-73bb08759c53)
+		)
+		(pin "3"
+			(uuid 241fcc80-17fd-4609-b96c-750aba7ab94f)
+		)
+		(pin "4"
+			(uuid a329ad7f-bf7c-4f4b-a508-bc4ad63e5478)
+		)
+		(pin "5"
+			(uuid c92f1900-3025-4d21-9d00-0667524dd800)
+		)
+		(instances
+			(project "hallman_radio_mod_kicad"
+				(path "/af738c2d-7d95-477f-a9ec-3896d00a5766"
+					(reference "V3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 355 44.84) (xy 355 42.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 55456da1-0264-4f67-802f-b5ed18afc9cc)
+	)
+	(label "EYE_P"
+		(at 355 42.3 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid 0045c482-a553-44cc-85d1-3b7a22e03fd4)
+	)
+	(wire
+		(pts
+			(xy 344.84 55) (xy 342.3 55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid f7f768c1-5a33-44f5-a64c-9af60b88c6d9)
+	)
+	(label "AVC"
+		(at 342.3 55 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid b82744d0-a5a2-4f07-b5ef-2e5cb3065952)
+	)
+	(wire
+		(pts
+			(xy 365.16 51.19) (xy 367.7 51.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid a24bec2e-a85f-4700-830a-fceeeed30407)
+	)
+	(label "A"
+		(at 367.7 51.19 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid 10be8c23-3170-431b-a251-50460ff4c728)
+	)
+	(wire
+		(pts
+			(xy 355 65.16) (xy 355 67.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 3e41176a-efb4-40d7-8ab0-cdf0e1956b29)
+	)
+	(symbol
+		(lib_id "hallman:GND")
+		(at 355 67.7 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid e5efd928-3499-416d-bef1-1301f4063693)
+		(property "Reference" "#PWR11"
+			(at 355 73.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Value" "GND"
+			(at 355 71.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 355 67.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Datasheet" ""
+			(at 355 67.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Description" ""
+			(at 355 67.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(pin "1"
+			(uuid e37cd0fc-e742-466b-8489-2d8580559b4c)
+		)
+		(instances
+			(project "hallman_radio_mod_kicad"
+				(path "/af738c2d-7d95-477f-a9ec-3896d00a5766"
+					(reference "#PWR11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "hallman:R")
+		(at 385 55 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid 2f0446b2-4cc4-4058-9ace-ef063a82b24d)
+		(property "Reference" "R4"
+			(at 387.54 54.365 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1M"
+			(at 387.54 56.905 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 385 55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Datasheet" ""
+			(at 385 55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Description" ""
+			(at 385 55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(pin "1"
+			(uuid c8c1a674-f2ee-4693-b0c9-49a56d94ee02)
+		)
+		(pin "2"
+			(uuid 7c4491fe-e551-4c16-9263-8e3e0a7cf48d)
+		)
+		(instances
+			(project "hallman_radio_mod_kicad"
+				(path "/af738c2d-7d95-477f-a9ec-3896d00a5766"
+					(reference "R4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 385 51.19) (xy 385 48.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid db638eb7-4141-4d40-b41c-6b71820705dd)
+	)
+	(label "EYE_P"
+		(at 385 48.65 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid 666bffa5-6a26-4dd9-b41c-3d1eac9c02ae)
+	)
+	(wire
+		(pts
+			(xy 385 58.81) (xy 385 61.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 97be41a5-b893-4bd1-967c-086b73e18bf4)
+	)
+	(label "A"
+		(at 385 61.35 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid f44fbaf6-a74b-4255-aa0e-635bf8a01eba)
+	)
+	(symbol
+		(lib_id "hallman:TUBE_6ZDH3A")
+		(at 40 135 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid eac07436-5aed-4c73-9a4c-706b7e8c223a)
+		(property "Reference" "V4"
+			(at 46.35 123.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "6Z-DH3A"
+			(at 46.35 125.475 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 40 135 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Datasheet" ""
+			(at 40 135 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Description" ""
+			(at 40 135 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(pin "2"
+			(uuid 2590f390-8e84-4c78-9479-5161394f742a)
+		)
+		(pin "G"
+			(uuid 2fa195fb-897f-4cc6-acd4-1b1966c2aff5)
+		)
+		(pin "4"
+			(uuid ce28fe00-f573-4b1b-aa4c-0dc04b6a5d6f)
+		)
+		(pin "5"
+			(uuid 131594a6-6634-4c96-b1c7-c6cdd044549b)
+		)
+		(instances
+			(project "hallman_radio_mod_kicad"
+				(path "/af738c2d-7d95-477f-a9ec-3896d00a5766"
+					(reference "V4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 40 124.84) (xy 40 122.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid a2c9833e-bb75-478c-91ff-fda5076185c8)
+	)
+	(label "AF_P"
+		(at 40 122.3 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid 2af29e0b-f9e6-4d9d-aa41-5d72e8249837)
+	)
+	(wire
+		(pts
+			(xy 29.84 137.54) (xy 27.3 137.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid cf621080-3b44-43dc-a546-9df3c073403e)
+	)
+	(label "D"
+		(at 27.3 137.54 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid f5b282d9-35f2-4949-8c20-6141f58c16bd)
+	)
+	(wire
+		(pts
+			(xy 40 145.16) (xy 40 147.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 4597c03f-80bb-4f7f-ad24-ba6931cdae99)
+	)
+	(symbol
+		(lib_id "hallman:GND")
+		(at 40 147.7 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid bbd4c3d7-6756-45c8-a47d-6adac2d738b3)
+		(property "Reference" "#PWR12"
+			(at 40 153.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Value" "GND"
+			(at 40 151.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 40 147.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Datasheet" ""
+			(at 40 147.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Description" ""
+			(at 40 147.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(pin "1"
+			(uuid 58e0762c-6808-4fd0-b2c1-7f6d7c2f8c95)
+		)
+		(instances
+			(project "hallman_radio_mod_kicad"
+				(path "/af738c2d-7d95-477f-a9ec-3896d00a5766"
+					(reference "#PWR12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 29.84 133.73) (xy 27.3 133.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 3967acf5-5750-4c3b-b358-986cfe0617a0)
+	)
+	(label "VOL_W"
+		(at 27.3 133.73 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid 9495478f-cb56-4b50-b280-48ebeb35f8ab)
+	)
+	(symbol
+		(lib_id "hallman:POT")
+		(at 62 135 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid 94b9d10b-0204-45ea-b459-af6086ff630c)
+		(property "Reference" "RV1"
+			(at 64.54 134.365 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Volume"
+			(at 64.54 136.905 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 62 135 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Datasheet" ""
+			(at 62 135 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Description" ""
+			(at 62 135 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(pin "1"
+			(uuid f027854d-7d5e-4699-a8c2-accbde10206f)
+		)
+		(pin "3"
+			(uuid cfbe14ea-04ac-42dc-ace5-ebf011be5239)
+		)
+		(pin "2"
+			(uuid fa541a9d-49f6-4d47-a11d-4b7733b0328c)
+		)
+		(instances
+			(project "hallman_radio_mod_kicad"
+				(path "/af738c2d-7d95-477f-a9ec-3896d00a5766"
+					(reference "RV1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 62 131.19) (xy 62 128.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid e66eb4e2-3827-4689-85fc-351daa84bbc2)
+	)
+	(label "B"
+		(at 62 128.65 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid c2038125-161f-42bf-9b94-f6cd484a21f3)
+	)
+	(wire
+		(pts
+			(xy 67.08 135) (xy 69.62 135)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 5e6c526f-a539-4652-9915-186d86b7c39f)
+	)
+	(label "VOL_W"
+		(at 69.62 135 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid ce6854ae-790d-4ae3-84c1-ecb9bebabad8)
+	)
+	(wire
+		(pts
+			(xy 62 138.81) (xy 62 141.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 5a73c550-f704-49b4-8f92-6928eb70b997)
+	)
+	(symbol
+		(lib_id "hallman:GND")
+		(at 62 141.35 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid 279bd817-119f-4170-81ae-f83b2648ac9f)
+		(property "Reference" "#PWR13"
+			(at 62 147.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Value" "GND"
+			(at 62 145.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 62 141.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Datasheet" ""
+			(at 62 141.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Description" ""
+			(at 62 141.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(pin "1"
+			(uuid 829654f6-e0d2-4fb4-bb6a-e3f1f9580ccb)
+		)
+		(instances
+			(project "hallman_radio_mod_kicad"
+				(path "/af738c2d-7d95-477f-a9ec-3896d00a5766"
+					(reference "#PWR13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "hallman:C")
+		(at 84 135 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid 4b92bb3d-0fc4-4f73-b3a5-6110fe4b42ad)
+		(property "Reference" "C4"
+			(at 86.54 134.365 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "250p"
+			(at 86.54 136.905 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 84 135 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Datasheet" ""
+			(at 84 135 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Description" ""
+			(at 84 135 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(pin "1"
+			(uuid 93d1b082-3e9f-4b09-be89-1277df25dd08)
+		)
+		(pin "2"
+			(uuid cce44b8a-0a45-463f-b93d-c1dc44f97b47)
+		)
+		(instances
+			(project "hallman_radio_mod_kicad"
+				(path "/af738c2d-7d95-477f-a9ec-3896d00a5766"
+					(reference "C4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 84 131.19) (xy 84 128.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 106cc0d4-c294-4907-9894-edcf25725c36)
+	)
+	(label "B"
+		(at 84 128.65 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid 90234fa3-f5e8-4373-9b2d-eefcae409da4)
+	)
+	(wire
+		(pts
+			(xy 84 138.81) (xy 84 141.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid ec684248-87b5-48a1-8c35-637ff1654580)
+	)
+	(symbol
+		(lib_id "hallman:GND")
+		(at 84 141.35 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid ed5f3f9e-890c-4ff8-836c-81de56c14273)
+		(property "Reference" "#PWR14"
+			(at 84 147.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Value" "GND"
+			(at 84 145.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 84 141.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Datasheet" ""
+			(at 84 141.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Description" ""
+			(at 84 141.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(pin "1"
+			(uuid 4a520e9d-49b3-4109-97de-4acad9772ad4)
+		)
+		(instances
+			(project "hallman_radio_mod_kicad"
+				(path "/af738c2d-7d95-477f-a9ec-3896d00a5766"
+					(reference "#PWR14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "hallman:R")
+		(at 98 135 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid afbcebc0-8630-4d86-9974-d096c160db49)
+		(property "Reference" "R5"
+			(at 100.54 134.365 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "5M"
+			(at 100.54 136.905 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 98 135 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Datasheet" ""
+			(at 98 135 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Description" ""
+			(at 98 135 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(pin "1"
+			(uuid 2b7b31df-56b3-43a3-979f-a716fab1d982)
+		)
+		(pin "2"
+			(uuid a4df7fa0-af7b-4ea1-ba5b-c77765db0cdf)
+		)
+		(instances
+			(project "hallman_radio_mod_kicad"
+				(path "/af738c2d-7d95-477f-a9ec-3896d00a5766"
+					(reference "R5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 98 131.19) (xy 98 128.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid e9c2d8b8-9494-492e-bda4-e960169086e4)
+	)
+	(label "VOL_W"
+		(at 98 128.65 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid 0a84852c-c5b1-4c33-8051-894ecb2e660c)
+	)
+	(wire
+		(pts
+			(xy 98 138.81) (xy 98 141.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid d4edadf8-46a0-4ef2-b00e-a47c1c49ee94)
+	)
+	(symbol
+		(lib_id "hallman:GND")
+		(at 98 141.35 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid 19828620-fffc-424e-a76d-225c9ae9952c)
+		(property "Reference" "#PWR15"
+			(at 98 147.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Value" "GND"
+			(at 98 145.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 98 141.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Datasheet" ""
+			(at 98 141.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Description" ""
+			(at 98 141.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(pin "1"
+			(uuid a527992c-08e6-4c1e-834a-f24056873b54)
+		)
+		(instances
+			(project "hallman_radio_mod_kicad"
+				(path "/af738c2d-7d95-477f-a9ec-3896d00a5766"
+					(reference "#PWR15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "hallman:R")
+		(at 112 135 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid 3a390e90-216f-4084-87c4-d48f0613267e)
+		(property "Reference" "R6"
+			(at 114.54 134.365 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "250k"
+			(at 114.54 136.905 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 112 135 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Datasheet" ""
+			(at 112 135 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Description" ""
+			(at 112 135 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(pin "1"
+			(uuid e1302e26-1fca-41a1-a79f-ef238e3694a8)
+		)
+		(pin "2"
+			(uuid 6d1e2241-352c-4139-a9ec-f6d9e8d44455)
+		)
+		(instances
+			(project "hallman_radio_mod_kicad"
+				(path "/af738c2d-7d95-477f-a9ec-3896d00a5766"
+					(reference "R6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 112 131.19) (xy 112 128.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid e58855b5-0ada-409d-8f0b-f2eb864d05ea)
+	)
+	(label "AF_P"
+		(at 112 128.65 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid 83e4b35b-4141-4c1b-a356-43ae9418b712)
+	)
+	(wire
+		(pts
+			(xy 112 138.81) (xy 112 141.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 29a83832-ab1e-483c-ac69-536af8508a84)
+	)
+	(label "A"
+		(at 112 141.35 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid a213a4b1-9635-47ec-ace4-dc7927b95087)
+	)
+	(symbol
+		(lib_id "hallman:C")
+		(at 126 135 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid aa538712-8be4-4a94-9d0b-589c701c0a02)
+		(property "Reference" "C5"
+			(at 128.54 134.365 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0.01u"
+			(at 128.54 136.905 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 126 135 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Datasheet" ""
+			(at 126 135 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Description" ""
+			(at 126 135 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(pin "1"
+			(uuid 110ce497-c03c-43a4-a9c0-08b0a75d4706)
+		)
+		(pin "2"
+			(uuid 1878e883-641c-48c8-ab52-6856560a97bd)
+		)
+		(instances
+			(project "hallman_radio_mod_kicad"
+				(path "/af738c2d-7d95-477f-a9ec-3896d00a5766"
+					(reference "C5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 126 131.19) (xy 126 128.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 16826323-8027-45a5-a371-b7e12cfe2fc9)
+	)
+	(label "AF_P"
+		(at 126 128.65 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid 413b92e2-2a13-4d6b-9689-995934b5e6e4)
+	)
+	(wire
+		(pts
+			(xy 126 138.81) (xy 126 141.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid eecea317-35f6-4382-bb75-254bc1f18e7a)
+	)
+	(label "OUT_G"
+		(at 126 141.35 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid f6fa749b-363d-4991-8472-4b3628380356)
+	)
+	(symbol
+		(lib_id "hallman:R")
+		(at 140 135 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid 548f7cde-08e6-48e0-94cf-6fc97229c5d1)
+		(property "Reference" "R7"
+			(at 142.54 134.365 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "500k"
+			(at 142.54 136.905 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 140 135 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Datasheet" ""
+			(at 140 135 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Description" ""
+			(at 140 135 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(pin "1"
+			(uuid d81ec60d-b980-4617-be84-59733aaca815)
+		)
+		(pin "2"
+			(uuid 141d1cc9-cb8e-4416-81f0-b7b462dc91f5)
+		)
+		(instances
+			(project "hallman_radio_mod_kicad"
+				(path "/af738c2d-7d95-477f-a9ec-3896d00a5766"
+					(reference "R7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 140 131.19) (xy 140 128.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid fb65d586-c419-4000-8bcf-f82bd188d298)
+	)
+	(label "OUT_G"
+		(at 140 128.65 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid ad487f80-01b7-4e00-beb6-94ba96e89118)
+	)
+	(wire
+		(pts
+			(xy 140 138.81) (xy 140 141.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 7becc900-63f3-4a50-b680-8adb02b062f5)
+	)
+	(symbol
+		(lib_id "hallman:GND")
+		(at 140 141.35 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid 5a4c4d64-6edf-4b76-b13c-4380750c017d)
+		(property "Reference" "#PWR16"
+			(at 140 147.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Value" "GND"
+			(at 140 145.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 140 141.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Datasheet" ""
+			(at 140 141.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Description" ""
+			(at 140 141.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(pin "1"
+			(uuid d905f245-f49c-4778-b9c9-f6e17560b0dc)
+		)
+		(instances
+			(project "hallman_radio_mod_kicad"
+				(path "/af738c2d-7d95-477f-a9ec-3896d00a5766"
+					(reference "#PWR16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "hallman:TUBE_6ZP1")
+		(at 170 135 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid 8bb49fe2-d6a4-4ef2-991a-2ca03fc7ceec)
+		(property "Reference" "V5"
+			(at 176.35 123.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "6Z-P1"
+			(at 176.35 125.475 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 170 135 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Datasheet" ""
+			(at 170 135 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Description" ""
+			(at 170 135 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(pin "2"
+			(uuid b421a1e1-4984-4e5e-9707-2e1bb1f11c04)
+		)
+		(pin "4"
+			(uuid 58e38568-d983-4fbd-b25c-72c17689ce81)
+		)
+		(pin "3"
+			(uuid dad56df6-fe06-439d-af48-9b0116e3bc1b)
+		)
+		(pin "5"
+			(uuid c2becd8d-af62-47cf-86ab-27e390baa0b1)
+		)
+		(instances
+			(project "hallman_radio_mod_kicad"
+				(path "/af738c2d-7d95-477f-a9ec-3896d00a5766"
+					(reference "V5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 170 124.84) (xy 170 122.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 53479262-d001-4286-819e-9da3c5ec90dd)
+	)
+	(label "OUT_P"
+		(at 170 122.3 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid df591148-19cc-49eb-a1e0-d46eaf42ffc6)
+	)
+	(wire
+		(pts
+			(xy 180.16 135) (xy 182.7 135)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 42588264-6f66-4f68-aae4-6591485c542c)
+	)
+	(label "A"
+		(at 182.7 135 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid 7d8a6a08-fbd7-4010-a51a-ce75a9d8e4c5)
+	)
+	(wire
+		(pts
+			(xy 159.84 137.54) (xy 157.3 137.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 760899b6-2fb4-416c-a884-ffb42fac7c4d)
+	)
+	(label "OUT_G"
+		(at 157.3 137.54 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid 895b0511-ecd0-4ca0-a861-264b86619962)
+	)
+	(wire
+		(pts
+			(xy 170 145.16) (xy 170 147.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 2d139e9f-b30f-4740-b248-819aad234e5c)
+	)
+	(label "OUT_K"
+		(at 170 147.7 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid d63294af-dc64-4a39-80e5-8bf7d439a3b2)
+	)
+	(symbol
+		(lib_id "hallman:R")
+		(at 195 135 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid 7a1c9d9c-f7c3-4f5e-b709-7d0ca8660f0a)
+		(property "Reference" "R8"
+			(at 197.54 134.365 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "750"
+			(at 197.54 136.905 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 195 135 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Datasheet" ""
+			(at 195 135 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Description" ""
+			(at 195 135 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(pin "1"
+			(uuid 5fd3a506-f831-4dd5-a01d-e8ee41a2c483)
+		)
+		(pin "2"
+			(uuid b386c811-c879-4419-9d3a-41e1543f65ef)
+		)
+		(instances
+			(project "hallman_radio_mod_kicad"
+				(path "/af738c2d-7d95-477f-a9ec-3896d00a5766"
+					(reference "R8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 195 131.19) (xy 195 128.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid e4c54929-6b06-4715-8a16-f25fbcabf863)
+	)
+	(label "OUT_K"
+		(at 195 128.65 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid 9509c0d7-9800-4caf-bfb2-ff2c78c9475d)
+	)
+	(wire
+		(pts
+			(xy 195 138.81) (xy 195 141.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid b34862b3-02fc-40d6-a58f-0915096b5d16)
+	)
+	(symbol
+		(lib_id "hallman:GND")
+		(at 195 141.35 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid cd775a83-d058-4980-a3b2-b0e1549da442)
+		(property "Reference" "#PWR17"
+			(at 195 147.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Value" "GND"
+			(at 195 145.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 195 141.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Datasheet" ""
+			(at 195 141.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Description" ""
+			(at 195 141.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(pin "1"
+			(uuid 3b7d12dd-a86f-4c4c-929c-e0fb7abc75a0)
+		)
+		(instances
+			(project "hallman_radio_mod_kicad"
+				(path "/af738c2d-7d95-477f-a9ec-3896d00a5766"
+					(reference "#PWR17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "hallman:C")
+		(at 209 135 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid 03e57cc6-6bdd-4863-969e-51b4825a4926)
+		(property "Reference" "C6"
+			(at 211.54 134.365 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7n"
+			(at 211.54 136.905 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 209 135 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Datasheet" ""
+			(at 209 135 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Description" ""
+			(at 209 135 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(pin "1"
+			(uuid 1b864f0a-6f52-4886-8fb8-8c1cd4fe2bf2)
+		)
+		(pin "2"
+			(uuid a7fb8791-338b-4a07-93ca-209c7f833c7e)
+		)
+		(instances
+			(project "hallman_radio_mod_kicad"
+				(path "/af738c2d-7d95-477f-a9ec-3896d00a5766"
+					(reference "C6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 209 131.19) (xy 209 128.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid a2072055-a739-4d22-9cac-10b50d9160c7)
+	)
+	(label "OUT_P"
+		(at 209 128.65 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid 3fc87ce7-bbac-48df-9784-246d4e4af080)
+	)
+	(wire
+		(pts
+			(xy 209 138.81) (xy 209 141.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid c32985d7-b522-451e-b9e9-d66cf8875dba)
+	)
+	(label "B+286V"
+		(at 209 141.35 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid ac29403e-4a49-4f1f-841b-870bf17b0adf)
+	)
+	(symbol
+		(lib_id "hallman:OPT")
+		(at 235 135 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid f3c72c25-d13f-4d07-a53f-6589044faa48)
+		(property "Reference" "T4"
+			(at 232.46 129.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Output xfmr"
+			(at 232.46 141.985 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 235 135 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Datasheet" ""
+			(at 235 135 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Description" ""
+			(at 235 135 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(pin "1"
+			(uuid e301d406-968a-4f19-af19-8906c10c6d7a)
+		)
+		(pin "2"
+			(uuid 70e46fcd-c1dd-4f74-ac49-0bd5248e5c64)
+		)
+		(pin "3"
+			(uuid 32bd0759-9190-4559-bdb2-f562f8e2bd88)
+		)
+		(pin "4"
+			(uuid 7cd8b578-ba57-48cd-aee4-22e8ebdc7df0)
+		)
+		(instances
+			(project "hallman_radio_mod_kicad"
+				(path "/af738c2d-7d95-477f-a9ec-3896d00a5766"
+					(reference "T4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 229.92 132.46) (xy 227.38 132.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid bef82627-2f7a-4453-9158-63dcf6eb2364)
+	)
+	(label "OUT_P"
+		(at 227.38 132.46 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid 507a93cd-7c44-475f-8e8e-e140157b5cfc)
+	)
+	(wire
+		(pts
+			(xy 229.92 137.54) (xy 227.38 137.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 5e0f007b-ed1a-42c1-ac0a-23b1f662fd0d)
+	)
+	(label "B+286V"
+		(at 227.38 137.54 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid 2455fdc5-d4f0-409e-887d-9699259824f5)
+	)
+	(wire
+		(pts
+			(xy 240.08 132.46) (xy 242.62 132.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 8b12bde4-c54d-4090-8b67-2abde11a0750)
+	)
+	(label "SPK1"
+		(at 242.62 132.46 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid b305b24f-c80f-4948-8e15-f92e31feab8b)
+	)
+	(wire
+		(pts
+			(xy 240.08 137.54) (xy 242.62 137.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 324f2ab1-27b3-4580-a9a5-2ac3972c7317)
+	)
+	(label "SPK2"
+		(at 242.62 137.54 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid e24db4a2-355b-46a8-a9f5-8b276ea6845a)
+	)
+	(symbol
+		(lib_id "hallman:SPEAKER")
+		(at 268 135 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid d199b660-f82e-487e-bb0c-2add10e5d146)
+		(property "Reference" "LS1"
+			(at 271.81 129.285 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Speaker"
+			(at 271.81 142.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 268 135 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Datasheet" ""
+			(at 268 135 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Description" ""
+			(at 268 135 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(pin "1"
+			(uuid db27539f-adb2-463a-abf1-0ac892d86bad)
+		)
+		(pin "2"
+			(uuid ea67bcf2-90ba-4c46-a939-f0f477ee8037)
+		)
+		(instances
+			(project "hallman_radio_mod_kicad"
+				(path "/af738c2d-7d95-477f-a9ec-3896d00a5766"
+					(reference "LS1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 262.92 133.73) (xy 260.38 133.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid e832db9b-4622-476e-ae1d-94cc018e16eb)
+	)
+	(label "SPK1"
+		(at 260.38 133.73 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid 421baeb9-5e7c-4c72-af94-63856200f3a0)
+	)
+	(wire
+		(pts
+			(xy 262.92 136.27) (xy 260.38 136.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 15d3f5d0-b10c-48b5-8a66-1f6b39dd2a00)
+	)
+	(label "SPK2"
+		(at 260.38 136.27 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid fbd9c2c6-f458-4627-81c1-8b58f4b31495)
+	)
+	(symbol
+		(lib_id "hallman:AC_IN")
+		(at 20 220 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid bf3366a8-975d-4a29-89f8-6de478354c38)
+		(property "Reference" "J1"
+			(at 22.54 219.365 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "AC 100V"
+			(at 22.54 221.905 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 20 220 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Datasheet" ""
+			(at 20 220 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Description" ""
+			(at 20 220 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(pin "1"
+			(uuid 30f26fe4-16c6-4449-a907-a23abd50bb57)
+		)
+		(pin "2"
+			(uuid 8dcce954-0815-4f32-ad89-59ea034cf46c)
+		)
+		(instances
+			(project "hallman_radio_mod_kicad"
+				(path "/af738c2d-7d95-477f-a9ec-3896d00a5766"
+					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 20 213.65) (xy 20 211.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 97416073-58c5-4418-9e4c-f0331276c044)
+	)
+	(label "AC1"
+		(at 20 211.11 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid 1d1c1016-16ab-4bfc-b269-b4dd7abffbe8)
+	)
+	(wire
+		(pts
+			(xy 20 226.35) (xy 20 228.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid a9b5e5ea-80de-40f8-a5e2-85e00257a33d)
+	)
+	(label "AC2"
+		(at 20 228.89 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid d1669d48-ea3e-4741-bcad-1ae5e5a7e203)
+	)
+	(symbol
+		(lib_id "hallman:FUSE")
+		(at 40 220 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid fe29e7c9-ccbf-4aba-ac63-4b797bbbb74f)
+		(property "Reference" "F1"
+			(at 42.54 219.365 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Fuse"
+			(at 42.54 221.905 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 40 220 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Datasheet" ""
+			(at 40 220 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Description" ""
+			(at 40 220 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(pin "1"
+			(uuid aa887565-4ad3-429b-b628-115fe491f3f0)
+		)
+		(pin "2"
+			(uuid 3f6c46a5-e4d2-4518-9458-55e37cf066aa)
+		)
+		(instances
+			(project "hallman_radio_mod_kicad"
+				(path "/af738c2d-7d95-477f-a9ec-3896d00a5766"
+					(reference "F1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 40 216.19) (xy 40 213.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 8253788f-5690-401f-93b9-7e8ff97471b8)
+	)
+	(label "AC1"
+		(at 40 213.65 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid 09ae6f88-e757-46df-b376-e9d8040b7d73)
+	)
+	(wire
+		(pts
+			(xy 40 223.81) (xy 40 226.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid eca578d0-25e1-4cb0-b752-8873a97907ee)
+	)
+	(label "AC1_F"
+		(at 40 226.35 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid 57eb2c63-cdcd-400e-aca1-6e359acfd111)
+	)
+	(symbol
+		(lib_id "hallman:SW")
+		(at 55 220 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid 03572c9a-35cc-4215-a8ba-17fa25d19162)
+		(property "Reference" "SW1"
+			(at 57.54 219.365 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Power"
+			(at 57.54 221.905 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 55 220 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Datasheet" ""
+			(at 55 220 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Description" ""
+			(at 55 220 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(pin "1"
+			(uuid 7c72e378-922d-422c-b783-01d4f8d38273)
+		)
+		(pin "2"
+			(uuid 6129d90d-e0fc-42e3-b968-696e035c5816)
+		)
+		(instances
+			(project "hallman_radio_mod_kicad"
+				(path "/af738c2d-7d95-477f-a9ec-3896d00a5766"
+					(reference "SW1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 55 214.92) (xy 55 212.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid a3e114ea-c076-4cb8-ad08-79d41f94e30c)
+	)
+	(label "AC2"
+		(at 55 212.38 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid 0deb0c4f-37c4-45a4-a023-c2e4cd69f774)
+	)
+	(wire
+		(pts
+			(xy 55 225.08) (xy 55 227.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid cf70a2f1-b1fe-4878-8eca-10690b35b615)
+	)
+	(label "AC2_SW"
+		(at 55 227.62 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid 5e980684-fa86-4a08-ae7a-e930fed0af25)
+	)
+	(symbol
+		(lib_id "hallman:PT")
+		(at 95 220 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid f1cbb25a-6e59-4917-a180-0d587ae223e8)
+		(property "Reference" "T5"
+			(at 92.46 201.585 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Power xfmr"
+			(at 92.46 239.685 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 95 220 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Datasheet" ""
+			(at 95 220 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Description" ""
+			(at 95 220 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(pin "1"
+			(uuid 69f14f98-f6a8-473e-9f88-9bdaf6a6d246)
+		)
+		(pin "2"
+			(uuid 42a5e33a-896e-4775-bf50-5fa7a94e0596)
+		)
+		(pin "3"
+			(uuid 10836e6a-109b-42fd-8068-f65414f31fcb)
+		)
+		(pin "4"
+			(uuid f9d10cf4-5413-4d11-99d2-10e9a02ac488)
+		)
+		(pin "5"
+			(uuid 6e7073a0-00c9-494e-8fea-1b9da790eb74)
+		)
+		(pin "6"
+			(uuid fad66df9-56db-4aa1-995b-e9068c45a07b)
+		)
+		(pin "7"
+			(uuid 1dbcda36-6f56-487c-98aa-e73ef8b49925)
+		)
+		(pin "8"
+			(uuid 45d75687-8d0a-4e73-a263-f77f845f22f3)
+		)
+		(instances
+			(project "hallman_radio_mod_kicad"
+				(path "/af738c2d-7d95-477f-a9ec-3896d00a5766"
+					(reference "T5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 87.38 212.38) (xy 84.84 212.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 099293e8-472c-4c4f-8004-a4b643e81201)
+	)
+	(label "AC1_F"
+		(at 84.84 212.38 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid b86a8a38-e9f7-45c5-ac28-c021723b6409)
+	)
+	(wire
+		(pts
+			(xy 87.38 227.62) (xy 84.84 227.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 03ac9e85-c75d-4235-94b9-e2305c330ab7)
+	)
+	(label "AC2_SW"
+		(at 84.84 227.62 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid 8dec3b70-a333-48f5-9bdc-1474dd414b1c)
+	)
+	(wire
+		(pts
+			(xy 102.62 204.76) (xy 105.16 204.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid f71ba5a7-b4c0-4375-bb8a-a4443803d52e)
+	)
+	(label "HV_AC"
+		(at 105.16 204.76 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid 87baa6f4-bf10-4c8a-9beb-536d345393ed)
+	)
+	(wire
+		(pts
+			(xy 102.62 212.38) (xy 105.16 212.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid b85225ea-234c-4edc-8ddb-dcc406b3863a)
+	)
+	(wire
+		(pts
+			(xy 105.16 212.38) (xy 105.16 209.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 90ff6924-50ee-4de1-803d-99e334a4a1a4)
+	)
+	(symbol
+		(lib_id "hallman:GND")
+		(at 105.16 209.84 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid 86ff3162-e8ec-4807-a515-75c451c722ec)
+		(property "Reference" "#PWR18"
+			(at 105.16 215.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Value" "GND"
+			(at 105.16 206.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Footprint" ""
+			(at 105.16 209.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Datasheet" ""
+			(at 105.16 209.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Description" ""
+			(at 105.16 209.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(pin "1"
+			(uuid eb7f217e-988f-40e9-99bb-c0aec7461070)
+		)
+		(instances
+			(project "hallman_radio_mod_kicad"
+				(path "/af738c2d-7d95-477f-a9ec-3896d00a5766"
+					(reference "#PWR18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 102.62 217.46) (xy 105.16 217.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 701dda83-e7f3-497a-94d5-1d0674e1d217)
+	)
+	(label "B+286V"
+		(at 105.16 217.46 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid 49dfe232-08a5-42a4-8420-6b4286b377e3)
+	)
+	(wire
+		(pts
+			(xy 102.62 222.54) (xy 105.16 222.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 8add37b7-504f-46d6-8850-9387a9a57bf8)
+	)
+	(label "RECT_F"
+		(at 105.16 222.54 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid 0f03d391-c77e-4718-9575-609c13867980)
+	)
+	(wire
+		(pts
+			(xy 102.62 227.62) (xy 105.16 227.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 2ab68c26-1e74-4dae-82f9-9a0159cd34a1)
+	)
+	(wire
+		(pts
+			(xy 105.16 227.62) (xy 105.16 230.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 1e6f5021-b630-4285-8b51-293f406fbc25)
+	)
+	(symbol
+		(lib_id "hallman:GND")
+		(at 105.16 230.16 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid 78722194-4f3a-43b3-bba5-084636a303eb)
+		(property "Reference" "#PWR19"
+			(at 105.16 236.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Value" "GND"
+			(at 105.16 233.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Footprint" ""
+			(at 105.16 230.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Datasheet" ""
+			(at 105.16 230.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Description" ""
+			(at 105.16 230.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(pin "1"
+			(uuid 2e8777f7-831a-4ae8-abfd-78b60d1a1d66)
+		)
+		(instances
+			(project "hallman_radio_mod_kicad"
+				(path "/af738c2d-7d95-477f-a9ec-3896d00a5766"
+					(reference "#PWR19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 102.62 235.24) (xy 105.16 235.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid f98ddddd-bbf1-427a-ac07-f4c557416a56)
+	)
+	(label "HEATER_6V3"
+		(at 105.16 235.24 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid 6db7f696-ecbf-446f-93cf-1b6f7a43a206)
+	)
+	(symbol
+		(lib_id "hallman:TUBE_12F")
+		(at 135 220 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid a7c6cd3a-c834-4138-96e4-afa0ba65123b)
+		(property "Reference" "V6"
+			(at 141.35 208.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "12F"
+			(at 141.35 210.475 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 135 220 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Datasheet" ""
+			(at 135 220 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Description" ""
+			(at 135 220 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(pin "2"
+			(uuid 94a2e578-a447-42da-a08a-11175c08109b)
+		)
+		(pin "1"
+			(uuid 84e4088e-4853-4c26-9c9d-3c77e210bb80)
+		)
+		(pin "4"
+			(uuid 993d84a4-f82a-4162-afb9-538fa74c4f1b)
+		)
+		(instances
+			(project "hallman_radio_mod_kicad"
+				(path "/af738c2d-7d95-477f-a9ec-3896d00a5766"
+					(reference "V6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 135 209.84) (xy 135 207.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 74b05dab-e446-477e-bad9-b57eef7333ad)
+	)
+	(label "HV_AC"
+		(at 135 207.3 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid 1fe118a6-d776-4c58-ad90-b7ae1d1d641c)
+	)
+	(wire
+		(pts
+			(xy 132.46 230.16) (xy 132.46 232.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 21467e48-f8a2-4d1b-b2fd-71183d6fa16d)
+	)
+	(label "B+286V"
+		(at 132.46 232.7 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid cdb6f9ec-5d6c-49cd-93b7-2c013fc59674)
+	)
+	(wire
+		(pts
+			(xy 137.54 230.16) (xy 137.54 232.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 1970c50f-5cfd-4b3a-9fd6-2c0b3a6db8af)
+	)
+	(label "RECT_F"
+		(at 137.54 232.7 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid a816f11f-a6cb-43f5-b724-c27a5837aea7)
+	)
+	(symbol
+		(lib_id "hallman:CP")
+		(at 160 220 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid 9d6f76fc-acce-4e93-9ac6-6c5eef69cf67)
+		(property "Reference" "C7"
+			(at 162.54 219.365 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "47u"
+			(at 162.54 221.905 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 160 220 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Datasheet" ""
+			(at 160 220 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Description" ""
+			(at 160 220 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(pin "1"
+			(uuid ff2e19d0-78b5-4576-8d1a-8a6aa0283c28)
+		)
+		(pin "2"
+			(uuid c47985cf-0772-429a-abb3-94b91a766dbf)
+		)
+		(instances
+			(project "hallman_radio_mod_kicad"
+				(path "/af738c2d-7d95-477f-a9ec-3896d00a5766"
+					(reference "C7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 160 216.19) (xy 160 213.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 5c69f1cf-d908-4f4f-bacb-e14c0156e034)
+	)
+	(label "B+286V"
+		(at 160 213.65 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid 4e2ee04e-d183-4099-8b9c-9b591b83cef6)
+	)
+	(wire
+		(pts
+			(xy 160 223.81) (xy 160 226.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 202cb7ff-5676-40f2-a052-b2bde8dfd8cc)
+	)
+	(symbol
+		(lib_id "hallman:GND")
+		(at 160 226.35 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid 0a305f03-2b49-436e-896e-ad85c2c4bb66)
+		(property "Reference" "#PWR20"
+			(at 160 232.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Value" "GND"
+			(at 160 230.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 160 226.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Datasheet" ""
+			(at 160 226.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Description" ""
+			(at 160 226.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(pin "1"
+			(uuid 6eb0703b-cae4-4412-bf6c-fd6f1bf3f755)
+		)
+		(instances
+			(project "hallman_radio_mod_kicad"
+				(path "/af738c2d-7d95-477f-a9ec-3896d00a5766"
+					(reference "#PWR20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "hallman:R")
+		(at 175 220 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid 68e3e862-e07c-4a98-ab60-e822d902f870)
+		(property "Reference" "R9"
+			(at 177.54 219.365 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "3k"
+			(at 177.54 221.905 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 175 220 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Datasheet" ""
+			(at 175 220 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Description" ""
+			(at 175 220 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(pin "1"
+			(uuid 50eb62f8-10dc-4b6a-a219-7d4b9e3d13c7)
+		)
+		(pin "2"
+			(uuid cf1e7d9d-c0dd-426a-b023-1807221a3e88)
+		)
+		(instances
+			(project "hallman_radio_mod_kicad"
+				(path "/af738c2d-7d95-477f-a9ec-3896d00a5766"
+					(reference "R9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 175 216.19) (xy 175 213.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid f5028bda-4c8d-4482-ac65-9d1491a54e91)
+	)
+	(label "B+286V"
+		(at 175 213.65 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid 934a7887-d1d1-4040-8bde-39d90bc54431)
+	)
+	(wire
+		(pts
+			(xy 175 223.81) (xy 175 226.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 3444720f-427b-4299-b58d-2f4024fa3fc5)
+	)
+	(label "A"
+		(at 175 226.35 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid 71a7a35f-3bd7-45a4-ab52-fbfbb1c78652)
+	)
+	(symbol
+		(lib_id "hallman:CP")
+		(at 190 220 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid bbe76908-1248-42a9-b738-c51a1c81d9f2)
+		(property "Reference" "C8"
+			(at 192.54 219.365 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10u"
+			(at 192.54 221.905 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 190 220 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Datasheet" ""
+			(at 190 220 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Description" ""
+			(at 190 220 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(pin "1"
+			(uuid cac91adb-5d49-4f06-af8c-e7850fade922)
+		)
+		(pin "2"
+			(uuid ac25b901-6da3-44fa-a5f7-73e57b4431f8)
+		)
+		(instances
+			(project "hallman_radio_mod_kicad"
+				(path "/af738c2d-7d95-477f-a9ec-3896d00a5766"
+					(reference "C8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 190 216.19) (xy 190 213.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 426eea2b-3f08-401e-a352-a79f3fde9893)
+	)
+	(label "A"
+		(at 190 213.65 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid 4147bc54-8271-41c4-b4b8-8e039322e889)
+	)
+	(wire
+		(pts
+			(xy 190 223.81) (xy 190 226.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 4c13f76b-d219-49bd-9f72-01f0112e744e)
+	)
+	(symbol
+		(lib_id "hallman:GND")
+		(at 190 226.35 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid e26444c6-bf76-4505-9c72-9421a6c13fb6)
+		(property "Reference" "#PWR21"
+			(at 190 232.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Value" "GND"
+			(at 190 230.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 190 226.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Datasheet" ""
+			(at 190 226.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(property "Description" ""
+			(at 190 226.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide)
+		)
+		(pin "1"
+			(uuid 0282c91a-2ef1-44e1-a0a8-3444eaab98a2)
+		)
+		(instances
+			(project "hallman_radio_mod_kicad"
+				(path "/af738c2d-7d95-477f-a9ec-3896d00a5766"
+					(reference "#PWR21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 290 135) (xy 302.7 135)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid de8c1d1d-ce6e-4044-98ba-a5ffe4821edf)
+	)
+	(label "B"
+		(at 290 135 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid 46c45f15-a700-48bb-b13d-8431572b14fd)
+	)
+	(label "C"
+		(at 302.7 135 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid d5491ab4-b046-4d41-be79-396c1c72a421)
+	)
+	(text "RF / converter / IF / AVC / tuning eye   (sheet 2 of drawing)"
+		(exclude_from_sim no)
+		(at 10 25 0)
+		(effects
+			(font
+				(size 2 2)
+			)
+			(justify left bottom)
+		)
+		(uuid 6eb00aa6-5fee-4419-8e12-dfe8a1950f48)
+	)
+	(text "Detector / audio / output   (sheet 1 of drawing)"
+		(exclude_from_sim no)
+		(at 10 105 0)
+		(effects
+			(font
+				(size 2 2)
+			)
+			(justify left bottom)
+		)
+		(uuid c0778705-a2d0-4116-a8e5-aa6bc7ca34bf)
+	)
+	(text "Power supply   (sheet 1 of drawing)"
+		(exclude_from_sim no)
+		(at 10 190 0)
+		(effects
+			(font
+				(size 2 2)
+			)
+			(justify left bottom)
+		)
+		(uuid 1cd4e9d3-0211-445d-899e-34c3dab1c89e)
+	)
+	(text "VC1A and VC1B are the two sections of one ganged tuning capacitor."
+		(exclude_from_sim no)
+		(at 40 80 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid ff502223-7b97-4a37-8385-80fc3225db7d)
+	)
+	(text "Off-page connectors of the drawing, joined here by net labels:\n  A = B+ after 3k filter (202.4 V): IFT plates, screens (via 10k), 6Z-P1 screen, 250k load, 6E5 target/1M\n  B = detector load (volume pot top, 250p) -> 2M AVC feed\n  C = IFT2 secondary cold end, tied to B (wire at right of audio row)\n  D = IFT2 secondary hot end -> 6Z-DH3A diode (pin 4)"
+		(exclude_from_sim no)
+		(at 285 160 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid 42a414d9-839e-4595-ac2e-9f7ee3a909b4)
+	)
+	(text "Measured voltages from drawing:\n  B+286V node (12F filament / 47u): 286.4 V\n  A node (after 3k / 10u): 202.4 V\n  6Z-DH3A plate: 110.6 V\n  6Z-P1 plate: 285.5 V\nC6 was 5 nF originally (now 4.7 nF).\nHeater winding 6.3 V (measured 6.7 V), one end grounded;\ntube heater pins are not drawn (label HEATER_6V3).\nPin numbers are as written on the drawing; G = top-cap grid."
+		(exclude_from_sim no)
+		(at 285 200 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid a77f80f3-f54d-4c0e-9bfe-e1583d62cf78)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+)
