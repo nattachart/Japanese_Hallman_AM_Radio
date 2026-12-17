@@ -7166,12 +7166,6 @@
 		(uuid "397226ce-e403-4238-b9ac-718317bb4cb3")
 	)
 	(junction
-		(at 238.76 76.2)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3cc2a618-95b1-4eb1-a9ca-a734b76e80fb")
-	)
-	(junction
 		(at 96.52 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7190,12 +7184,6 @@
 		(uuid "4a5eebe1-b9f0-42ae-a99d-ad8314582310")
 	)
 	(junction
-		(at 224.79 93.98)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4d02009e-150d-4928-9430-642d35f759f9")
-	)
-	(junction
 		(at 309.88 30.48)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7206,6 +7194,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5986f504-f569-4b2f-9093-03869442c537")
+	)
+	(junction
+		(at 232.41 109.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5a197987-6e2f-4bf4-a6b7-13728e26894b")
 	)
 	(junction
 		(at 101.6 143.51)
@@ -7286,6 +7280,12 @@
 		(uuid "9d3a1ab8-2c75-47b8-aad9-70ddce437ac6")
 	)
 	(junction
+		(at 238.76 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a9d14b0c-bade-4ce9-a35d-978e6c56aded")
+	)
+	(junction
 		(at 238.76 109.22)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7314,6 +7314,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bf179000-c7ab-454b-a034-01ebab2e7fd4")
+	)
+	(junction
+		(at 224.79 93.98)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c3776cc5-5362-4272-b271-75d45b61bea8")
 	)
 	(junction
 		(at 152.4 30.48)
@@ -7386,6 +7392,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f944421d-5676-4aa7-8603-f77638ab8cfc")
+	)
+	(junction
+		(at 232.41 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fbdeb25d-4e02-411b-9f1d-e1d19d68b63b")
 	)
 	(no_connect
 		(at 227.33 238.76)
@@ -7763,7 +7775,7 @@
 	)
 	(wire
 		(pts
-			(xy 212.09 109.22) (xy 238.76 109.22)
+			(xy 212.09 109.22) (xy 232.41 109.22)
 		)
 		(stroke
 			(width 0)
@@ -8193,13 +8205,13 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 76.2) (xy 231.14 76.2)
+			(xy 232.41 76.2) (xy 232.41 90.17)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6929b428-928e-4d62-8d38-8c75946981ae")
+		(uuid "6a6f1428-0eeb-4a88-af07-78e93a599bcf")
 	)
 	(wire
 		(pts
@@ -8240,6 +8252,16 @@
 			(type default)
 		)
 		(uuid "6c546339-c26e-4278-bfb0-661f4a180e7f")
+	)
+	(wire
+		(pts
+			(xy 232.41 76.2) (xy 238.76 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ccb939e-e847-4520-a938-e88ee11b3e08")
 	)
 	(wire
 		(pts
@@ -8363,6 +8385,16 @@
 	)
 	(wire
 		(pts
+			(xy 232.41 109.22) (xy 238.76 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "80206295-9b72-409f-973a-2961a932e068")
+	)
+	(wire
+		(pts
 			(xy 86.36 44.45) (xy 86.36 50.8)
 		)
 		(stroke
@@ -8470,16 +8502,6 @@
 			(type default)
 		)
 		(uuid "8e5f05ca-4709-4d6f-b944-ddb7eaa7458c")
-	)
-	(wire
-		(pts
-			(xy 228.6 93.98) (xy 228.6 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "911e2b89-5032-4f68-bd50-a2de22ba30f9")
 	)
 	(wire
 		(pts
@@ -8600,16 +8622,6 @@
 			(type default)
 		)
 		(uuid "9ba04b0c-0712-4f8b-8ecd-0ad2b748296c")
-	)
-	(wire
-		(pts
-			(xy 224.79 93.98) (xy 228.6 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9cea0344-31f8-4188-a879-dba33e2c37f9")
 	)
 	(wire
 		(pts
@@ -9163,6 +9175,16 @@
 	)
 	(wire
 		(pts
+			(xy 224.79 76.2) (xy 224.79 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "decf3269-ba3f-4449-a9cc-1904bed0f127")
+	)
+	(wire
+		(pts
 			(xy 370.84 30.48) (xy 370.84 132.08)
 		)
 		(stroke
@@ -9230,6 +9252,16 @@
 			(type default)
 		)
 		(uuid "e8b68a03-2017-44ef-b4d5-24160e4b7a81")
+	)
+	(wire
+		(pts
+			(xy 232.41 97.79) (xy 232.41 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ea1ec18f-5442-4686-97ae-3f2e3458ebcb")
 	)
 	(wire
 		(pts
@@ -9874,7 +9906,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1d5a98f2-ca5e-4a27-8981-45cc3368a47d")
-		(property "Reference" "C16"
+		(property "Reference" "C17"
 			(at 314.198 101.092 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9938,7 +9970,7 @@
 		(instances
 			(project "hallman_radio_mod_kicad"
 				(path "/422f39a3-6907-44fe-8ecd-bd9fbacb88e2"
-					(reference "C16")
+					(reference "C17")
 					(unit 1)
 				)
 			)
@@ -9955,7 +9987,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1d71da1a-580a-4b8b-9239-2ebbbe9840e4")
-		(property "Reference" "C17"
+		(property "Reference" "C18"
 			(at 311.912 75.438 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10019,7 +10051,7 @@
 		(instances
 			(project "hallman_radio_mod_kicad"
 				(path "/422f39a3-6907-44fe-8ecd-bd9fbacb88e2"
-					(reference "C17")
+					(reference "C18")
 					(unit 1)
 				)
 			)
@@ -10981,7 +11013,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4de830b2-4559-445a-aae9-dd1fd57a0a2d")
-		(property "Reference" "C13"
+		(property "Reference" "C14"
 			(at 257.81 221.615 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11045,7 +11077,7 @@
 		(instances
 			(project "hallman_radio_mod_kicad"
 				(path "/422f39a3-6907-44fe-8ecd-bd9fbacb88e2"
-					(reference "C13")
+					(reference "C14")
 					(unit 1)
 				)
 			)
@@ -11979,7 +12011,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "79083796-3244-4815-b77f-f4478cdf71e3")
-		(property "Reference" "C15"
+		(property "Reference" "C16"
 			(at 305.562 101.092 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12043,7 +12075,7 @@
 		(instances
 			(project "hallman_radio_mod_kicad"
 				(path "/422f39a3-6907-44fe-8ecd-bd9fbacb88e2"
-					(reference "C15")
+					(reference "C16")
 					(unit 1)
 				)
 			)
@@ -13122,7 +13154,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9a1e2924-99a6-4bc4-8cfe-7548420978ec")
-		(property "Reference" "C14"
+		(property "Reference" "C15"
 			(at 278.13 69.215 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13186,7 +13218,7 @@
 		(instances
 			(project "hallman_radio_mod_kicad"
 				(path "/422f39a3-6907-44fe-8ecd-bd9fbacb88e2"
-					(reference "C14")
+					(reference "C15")
 					(unit 1)
 				)
 			)
@@ -14929,7 +14961,7 @@
 	)
 	(symbol
 		(lib_id "hallman:R_H")
-		(at 234.95 76.2 0)
+		(at 228.6 76.2 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14939,7 +14971,7 @@
 		(dnp no)
 		(uuid "f36a6ac2-8d73-4247-8ff9-8d0c43198da0")
 		(property "Reference" "R11"
-			(at 232.41 73.152 0)
+			(at 226.06 73.152 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14950,7 +14982,7 @@
 			)
 		)
 		(property "Value" "22k"
-			(at 232.41 79.248 0)
+			(at 226.06 79.248 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14961,7 +14993,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 234.95 76.2 0)
+			(at 228.6 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14972,7 +15004,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 234.95 76.2 0)
+			(at 228.6 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14983,7 +15015,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 234.95 76.2 0)
+			(at 228.6 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15252,6 +15284,87 @@
 			(project "hallman_radio_mod_kicad"
 				(path "/422f39a3-6907-44fe-8ecd-bd9fbacb88e2"
 					(reference "U2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "hallman:C")
+		(at 232.41 93.98 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fc41f378-a051-487e-b67d-2e856cd9007f")
+		(property "Reference" "C13"
+			(at 226.06 93.726 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "120p"
+			(at 226.06 96.266 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 232.41 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 232.41 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 232.41 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "891b6fdb-184f-4fcf-8193-82671caf606c")
+		)
+		(pin "2"
+			(uuid "d2070f8c-3877-43b1-84c7-b406ee58add8")
+		)
+		(instances
+			(project "hallman_radio_mod_kicad"
+				(path "/422f39a3-6907-44fe-8ecd-bd9fbacb88e2"
+					(reference "C13")
 					(unit 1)
 				)
 			)
